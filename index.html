@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Patthi Bhuvaneswari — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="brand">Patthi Bhuvaneswari</div>
+    <nav class="navlinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+      <a class="resume" href="./sofwaredeveloperresume.pdf" download>Resume</a>
+    </nav>
+  </header>
+
+  <main>
+
+    
+    <section id="about" class="section hero about-bg soft-glow">
+      <div class="section-inner hero-grid">
+        <div class="hero-left">
+          <div class="avatar-card card">
+            <img src="./WhatsApp Image 2025-11-19 at 10.42.40 PM.jpeg" alt="Patthi Bhuvaneswari">
+          </div>
+          <div class="tags">
+            <span class="chip">Java</span>
+            <span class="chip">Python</span>
+            <span class="chip">SQL</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <h1>Hello — I'm <span class="accent">Patthi Bhuvaneswari</span></h1>
+          <p class="lead">
+            <bold>About Me</bold>
+
+My name is Patthi Bhuvaneswari, and I am a passionate Java Full Stack Trainee who enjoys building clean, efficient, and user-friendly applications. I come from Macherla, and I have always been motivated by curiosity and the desire to learn something new every day.
+
+I am currently developing strong skills in Core Java, JDBC, Spring Boot, HTML, CSS, JavaScript, and SQL. I love understanding how things work—from backend logic to frontend design—and turning ideas into working solutions.
+
+I consider myself an adaptable, self-driven, and responsible learner who believes in writing quality code, collaborating with teams, and continuously improving through practice and feedback.
+
+My goal is to grow into a skilled Java Full Stack Developer and contribute innovative ideas that help organizations build better products while advancing my own professional journey.</p>
+
+
+
+          <div class="hero-actions">
+            <a class="btn gradient" href="#projects">View Projects</a>
+            <a class="btn outline" href="#education">My Education</a>
+            <a class="btn ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="education" class="section section-edu gradient-hover">
+      <div class="section-inner narrow">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-dot"></div>
+            <div class="edu-body">
+              <h3>B.Tech — Information Technology</h3>
+              <small class="muted">Vignan's Nirula Institute of Technology and Science for Women • 2021 — 2025</small>
+              <p class="muted small">Relevant: Data Structures, Machine Learning, DBMS, Web Technologies.</p>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-dot"></div>
+            <div class="edu-body">
+              <h3>Intermediate — MPC</h3>
+              <small class="muted">Navodaya Junior College, Gurazala • 2019 — 2021</small>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-dot"></div>
+            <div class="edu-body">
+              <h3>SSC</h3>
+              <small class="muted">Sri Viveka High School • Completed 2019</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="section section-projects">
+      <div class="section-inner narrow">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <figure class="project-card tilt-strong">
+            <img src="./plantleafdisease.png" alt="Plant Leaf Disease">
+            <figcaption>
+              <h3>Plant Leaf Disease Detection</h3>
+              <p class="muted small">ResNet9 + CBAM attention, augmentation, Flask UI for image upload & classification.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card tilt-strong">
+            <img src="./banking system.png" alt="Online Banking" width="50" height="50">
+            <figcaption>
+              <h3>Online Banking System</h3>
+              <p class="muted small">Java + JDBC: authentication, transactions, account management.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card tilt-strong">
+            <img src="./hotel.jpg" alt="Hotel Reservation">
+            <figcaption>
+              <h3>Hotel Room Reservation</h3>
+              <p class="muted small">OOP-based reservation system with search, booking & cancellation.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        
+        <div class="project-briefs">
+          <article id="p1" class="project-brief neon-hover card">
+            <h4>Plant Leaf Disease — Brief</h4>
+            <p class="muted small">U🌿 Brief Project Explanation (Point-wise)
+⭐ 1. Problem Statement
+
+Farmers struggle to identify plant leaf diseases early using the naked eye.
+
+Traditional methods are slow, inaccurate, and require expert knowledge.
+
+⭐ 2. Objective
+
+To automatically detect plant leaf diseases from leaf images using an improved deep learning model (ResNet-9 + CBAM Attention).
+
+⭐ 3. Why ResNet-9?
+
+ResNet-9 is a lightweight, faster, and high-accuracy convolutional neural network.
+
+Residual blocks help the model learn deeper features without vanishing gradient problems.
+
+⭐ 4. What is CBAM Attention?
+
+CBAM (Convolutional Block Attention Module) adds Channel Attention + Spatial Attention.
+
+It tells the model which features are important and where to focus in the image.
+
+⭐ 5. How CBAM Improves ResNet-9
+
+Enhances important disease-related regions like spots, textures, veins.
+
+Removes unnecessary background noise.
+
+Improves accuracy and feature extraction.
+
+Helps model detect even small or hidden disease patterns.
+
+⭐ 6. Input to the System
+
+A leaf image is uploaded by the user.
+
+The image is preprocessed (resize, normalize, augmentation).
+
+⭐ 7. Model Workflow
+
+Image → ResNet-9 layers
+
+Residual blocks extract deep features
+
+CBAM applies attention (channel + spatial)
+
+Features are classified using fully connected layers
+
+Output = Predicted disease (e.g., Blight, Rust, Healthy, etc.)
+
+⭐ 8. Dataset Used
+
+Public plant leaf dataset (e.g., PlantVillage).
+
+Contains labeled images of multiple crop diseases.
+
+⭐ 9. Evaluation Metrics
+
+Accuracy
+
+Precision
+
+Recall
+
+F1-score
+
+Confusion matrix
+
+⭐ 10. Results
+
+CBAM + ResNet-9 achieves better accuracy than normal CNN or basic ResNet-9.
+
+Clearly identifies disease patterns with fewer errors.
+
+⭐ 11. Advantages
+
+Fast and lightweight model
+
+High accuracy
+
+Works well on mobile/web applications
+
+Early detection helps reduce crop loss
+
+⭐ 12. Application
+
+Smart farming applications
+
+Mobile apps for farmers
+
+Agriculture monitoring systems
+
+Disease advisory systems</p>
+          </article>
+
+          <article id="p2" class="project-brief neon-hover card">
+            <h4>Online Banking — Brief</h4>
+            <p class="muted small">💻 Online Banking System Using Java – Brief Explanation
+⭐ 1. Project Overview
+
+The Online Banking System is a Java-based application that allows users to manage their bank accounts digitally. It provides essential banking operations through a secure interface.
+
+🔑 Key Features
+⭐ 2. User Authentication
+
+Login using username and password
+
+Validates user credentials
+
+Ensures secure access
+
+⭐ 3. Account Management
+
+View account details
+
+Check account balance
+
+Update profile information
+
+⭐ 4. Banking Operations
+
+Deposit money
+
+Withdraw money
+
+Fund transfer between accounts
+
+Transaction validation (no negative balance)
+
+⭐ 5. Transaction History
+
+Stores every transaction
+
+Displays past deposits, withdrawals, transfers
+
+Helps in tracking user activity
+
+⚙️ Technical Details
+⭐ 6. Technologies Used
+
+Java (Core Java / OOP concepts)
+
+JDBC for database connectivity
+
+MySQL / Oracle for storing user and transaction data
+
+Swing / JavaFX (optional) for GUI
+
+Servlets + JSP (if implemented in web)
+
+⭐ 7. Java Concepts Applied
+
+Classes & Objects
+
+Inheritance
+
+Encapsulation
+
+Polymorphism
+
+Exception Handling
+
+File Handling / Database Handling
+
+Collections (ArrayList, HashMap)
+
+🏗️ System Modules
+⭐ 8. Admin Module
+
+Add/Delete users
+
+View all accounts
+
+Monitor system activity
+
+⭐ 9. User Module
+
+Login
+
+Perform transactions
+
+Generate mini statement
+
+🔐 Security Features
+
+Password encryption (optional)
+
+Data validation
+
+Prevents unauthorized access
+
+🗃️ Database Tables
+
+Users Table – stores login details
+
+Accounts Table – stores account balance
+
+Transactions Table – stores transaction records
+
+🌟 Advantages
+
+Saves time for customers
+
+Reduces paper work
+
+Easy to access anytime
+
+Secure and reliable</p>
+          </article>
+
+          <article id="p3" class="project-brief neon-hover card">
+            <h4>Hotel Reservation — Brief</h4>
+            <p class="muted small">O🏨 Hotel Management System Using Java – Brief Project Explanation
+⭐ 1. Project Overview
+
+A Hotel Management System is a Java-based application that helps manage daily hotel operations such as room booking, check-in, check-out, payments, and customer details.
+It replaces manual work with a digital, fast, and error-free system.
+
+🔑 Key Features
+⭐ 2. Room Booking
+
+Users can check room availability.
+
+Book rooms (AC, Non-AC, Deluxe, Suite, etc.).
+
+Assign rooms to customers.
+
+⭐ 3. Customer Management
+
+Add new customer details.
+
+Store customer ID proof, name, address, contact.
+
+Update or view customer information.
+
+⭐ 4. Check-In / Check-Out
+
+Check-in process assigns a room and generates a receipt.
+
+Check-out calculates total bill based on stay duration.
+
+⭐ 5. Billing System
+
+Auto-generated bill with:
+
+Room charge
+
+Additional services (food, laundry, others)
+
+Tax calculation
+
+Provides printable invoice.
+
+⭐ 6. Staff Management (Optional)
+
+Add/Edit/Delete hotel staff
+
+Assign roles like Manager, Receptionist, Housekeeping
+
+⚙️ Technical Details
+⭐ 7. Technologies Used
+
+Core Java / OOP Concepts
+
+JDBC for database connectivity
+
+MySQL or Oracle as backend database
+
+Swing / JavaFX (optional) for GUI
+
+Servlets + JSP (optional — if web-based)
+
+🧩 Java Concepts Applied
+
+Classes & Objects
+
+Inheritance
+
+Polymorphism
+
+Encapsulation
+
+Collections (ArrayList, HashMap)
+
+Exception Handling
+
+Interfaces
+
+JDBC (CRUD operations)
+
+🗃️ Database Tables (Basic Structure)
+
+Rooms Table – room number, type, status (available/booked), price
+
+Customer Table – customer details
+
+Booking Table – booking info, check-in, check-out
+
+Staff Table – staff information
+
+Payment Table – bills, charges
+
+🌟 Advantages
+
+Reduces manual errors
+
+Fast booking and billing
+
+Centralized customer and room data
+
+Easy management of hotel operations
+
+Improves customer satisfaction
+
+📌 Application Areas
+
+Hotels
+
+Resorts
+
+Lodges
+
+Guest houses
+
+Hospitality management centers</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="skills" class="section section-skills">
+      <div class="section-inner narrow">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card neon-hover">
+            <h4>Python</h4>
+            <div class="bar"><span class="fill" style="width:90%"></span></div>
+          </div>
+
+          <div class="skill-card neon-hover">
+            <h4>Java</h4>
+            <div class="bar"><span class="fill" style="width:85%"></span></div>
+          </div>
+
+          <div class="skill-card neon-hover">
+            <h4>SQL</h4>
+            <div class="bar"><span class="fill" style="width:80%"></span></div>
+          </div>
+
+          <div class="skill-card neon-hover">
+            <h4>HTML & CSS</h4>
+            <div class="bar"><span class="fill" style="width:95%"></span></div>
+          </div>
+
+          <div class="skill-card neon-hover">
+            <h4>Spring Boot</h4>
+            <div class="bar"><span class="fill" style="width:75%"></span></div>
+          </div>
+
+          <div class="skill-card neon-hover">
+            <h4>Machine Learning</h4>
+            <div class="bar"><span class="fill" style="width:78%"></span></div>
+          </div>
+          <div class="skill-card neon-hover">
+            <h4>JDBC</h4>
+            <div class="bar"><span class="fill" style="width:78%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="hobbies" class="section section-hobbies">
+      <div class="section-inner narrow">
+        <h2 class="section-title">Hobbies</h2>
+
+        <div class="cards-row">
+          <div class="mini-card soft-glow">
+            <strong>Listening to Music</strong>
+            <p class="muted small">Helps me focus while coding.</p>
+          </div>
+
+          <div class="mini-card soft-glow">
+            <strong>Cooking</strong>
+            <p class="muted small">Favorite: papucharu + omelette with rice.</p>
+          </div>
+
+          <div class="mini-card soft-glow">
+            <strong>Reading News</strong>
+            <p class="muted small">Keeps me updated on tech & world events.</p>
+          </div>
+          <div class="mini-card soft-glow">
+            <strong>Enjoy learning new things every day</strong>
+            <p class="muted small">Keeps me updated on  new technologies</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="achievements" class="section section-achieve gradient-hover">
+      <div class="section-inner narrow">
+        <h2 class="section-title">Achievements</h2>
+
+        <div class="achieve-list">
+          <div class="achieve-item">Participated in colleage conducted events</div>
+          <div class="achieve-item">Qualified for multiple internship assessments</div>
+          <div class="achieve-item">Consistent academic performance</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact soft-glow">
+      <div class="section-inner narrow">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-grid">
+          <div class="contact-card card">
+            <h3>Get in touch</h3>
+            <p class="muted small">Email: <strong class="accent">patthibhuvaneswari@gmail.com</strong></p>
+            <p class="muted small">Phone: <strong class="accent">+91 8341948470</strong></p>
+            <p class="muted small">Location: Macherla</p>
+          </div>
+
+          <div class="contact-card card">
+            <form action="#" method="post" class="contact-form" novalidate>
+              <label class="small muted">Name</label>
+              <input type="text" name="name" placeholder="Your name" required>
+              <label class="small muted">Email</label>
+              <input type="email" name="email" placeholder="Your email" required>
+              <label class="small muted">Message</label>
+              <textarea name="message" rows="5" placeholder="Message"></textarea>
+              <button class="btn gradient" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+     <div class="social-icons">
+            <a href="https://www.linkedin.com/in/bhuvaneswari-patthi-1a8978238/" target="_blank" class="icon linkedin">LinkedIn</a>
+            <a href="https://github.com/patthibhuvaneswari" target="_blank" class="icon github">GitHub</a>
+            <a href="https://wa.me/918341948470" target="_blank" class="icon whatsapp">WhatsApp</a>
+        </div>
+    </div>
+</section>
+
+  </main>
+
+  <footer class="footer muted">
+    © 2025 Patthi Bhuvaneswari • Built with HTML & CSS
+  </footer>
+
+</body>
+</html>
